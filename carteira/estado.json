@@ -2,32 +2,52 @@
   "inicio": "2026-10-05",
   "eventos_do_dia": {
     "compradas": [
-      "ENEV3"
+      "CMIG4",
+      "CURY3"
     ],
-    "encerradas": [],
-    "novos_sinais": [
+    "encerradas": [
+      {
+        "ativo": "TOTS3",
+        "motivo": "Stop",
+        "resultado_pct": -1.14,
+        "resultado_rs": -11.44
+      },
       {
         "ativo": "CMIG4",
-        "setups": "Cruzamento MME 9/21 + Rompimento de resistência",
-        "bem_avaliado": true
+        "motivo": "Stop",
+        "resultado_pct": -1.32,
+        "resultado_rs": -13.17
       },
       {
         "ativo": "CURY3",
-        "setups": "Cruzamento MACD + Cruzamento MME 9/21 + Rompimento de resistência",
+        "motivo": "Stop",
+        "resultado_pct": -1.3,
+        "resultado_rs": -13.05
+      }
+    ],
+    "novos_sinais": [
+      {
+        "ativo": "EQTL3",
+        "setups": "Cruzamento MME 9/21 + Testando suporte",
         "bem_avaliado": true
       },
       {
-        "ativo": "VIVA3",
+        "ativo": "ITUB4",
+        "setups": "Cruzamento MACD + Cruzamento MME 9/21",
+        "bem_avaliado": true
+      },
+      {
+        "ativo": "NATU3",
         "setups": "Cruzamento MACD + Divergência no MACD",
         "bem_avaliado": false
       },
       {
-        "ativo": "SMAL11",
-        "setups": "Cruzamento MME 9/21 + Rompimento de resistência",
+        "ativo": "PETR4",
+        "setups": "Cruzamento MACD + Testando suporte",
         "bem_avaliado": true
       }
     ]
   },
-  "atualizado_em": "02/12/2026 05:14",
-  "ultimo_dia": "2026-11-30"
+  "atualizado_em": "02/12/2026 06:26",
+  "ultimo_dia": "2026-12-01"
 }
