@@ -1,22 +1,41 @@
 {
   "inicio": "2026-11-05",
-  "ultimo_dia": "2026-11-27",
+  "ultimo_dia": "2026-11-30",
   "eventos": {
     "compradas": [],
-    "encerradas": [
+    "encerradas": [],
+    "programadas": [],
+    "novas_ordens": [
       {
-        "ativo": "CPFE3",
-        "dia": "2026-11-27",
-        "motivo": "Alvo (abriu acima)",
-        "resultado_pct": 9.73,
-        "resultado_rs": 95.6
+        "ativo": "PSSA3",
+        "setups": "Cruzamento MACD + Rompimento de resistência",
+        "forca": 2
+      },
+      {
+        "ativo": "CMIG4",
+        "setups": "Cruzamento MME 9/21 + Rompimento de resistência",
+        "forca": 2
       }
     ],
-    "programadas": [],
-    "novas_ordens": [],
     "fora_do_limite": [],
-    "sem_stop_valido": [],
+    "sem_stop_valido": [
+      {
+        "ativo": "CURY3",
+        "setups": "Cruzamento MACD + Cruzamento MME 9/21 + Rompimento de resistência",
+        "motivo": "Nenhum suporte a pelo menos 1,5x o ATR abaixo do preço"
+      },
+      {
+        "ativo": "VIVA3",
+        "setups": "Cruzamento MACD + Divergência no MACD",
+        "motivo": "Nenhum suporte a pelo menos 1,5x o ATR abaixo do preço"
+      },
+      {
+        "ativo": "SMAL11",
+        "setups": "Cruzamento MME 9/21 + Rompimento de resistência",
+        "motivo": "Nenhum suporte a pelo menos 1,5x o ATR abaixo do preço"
+      }
+    ],
     "canceladas": []
   },
-  "atualizado_em": "30/11/2026 09:50"
+  "atualizado_em": "01/12/2026 23:09"
 }

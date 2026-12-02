@@ -2,51 +2,32 @@
   "inicio": "2026-10-05",
   "eventos_do_dia": {
     "compradas": [
-      "CURY3",
-      "PSSA3",
-      "RDOR3",
-      "TOTS3"
+      "ENEV3"
     ],
-    "encerradas": [
+    "encerradas": [],
+    "novos_sinais": [
       {
-        "ativo": "BPAC11",
-        "motivo": "Alvo (abriu acima)",
-        "resultado_pct": 14.78,
-        "resultado_rs": 147.82
-      },
-      {
-        "ativo": "ENEV3",
-        "motivo": "Alvo (abriu acima)",
-        "resultado_pct": 4.44,
-        "resultado_rs": 44.37
-      },
-      {
-        "ativo": "DIVO11",
-        "motivo": "Alvo",
-        "resultado_pct": 7.58,
-        "resultado_rs": 75.8
+        "ativo": "CMIG4",
+        "setups": "Cruzamento MME 9/21 + Rompimento de resistência",
+        "bem_avaliado": true
       },
       {
         "ativo": "CURY3",
-        "motivo": "Stop",
-        "resultado_pct": -1.37,
-        "resultado_rs": -13.75
+        "setups": "Cruzamento MACD + Cruzamento MME 9/21 + Rompimento de resistência",
+        "bem_avaliado": true
       },
       {
-        "ativo": "RDOR3",
-        "motivo": "Stop",
-        "resultado_pct": -0.72,
-        "resultado_rs": -7.17
-      }
-    ],
-    "novos_sinais": [
+        "ativo": "VIVA3",
+        "setups": "Cruzamento MACD + Divergência no MACD",
+        "bem_avaliado": false
+      },
       {
-        "ativo": "ENEV3",
-        "setups": "Cruzamento MACD + Cruzamento MME 9/21 + Rompimento de resistência",
+        "ativo": "SMAL11",
+        "setups": "Cruzamento MME 9/21 + Rompimento de resistência",
         "bem_avaliado": true
       }
     ]
   },
-  "atualizado_em": "30/11/2026 09:50",
-  "ultimo_dia": "2026-11-27"
+  "atualizado_em": "01/12/2026 23:09",
+  "ultimo_dia": "2026-11-30"
 }
