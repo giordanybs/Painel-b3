@@ -2,52 +2,53 @@
   "inicio": "2026-10-05",
   "eventos_do_dia": {
     "compradas": [
-      "CMIG4",
-      "CURY3"
+      "EQTL3",
+      "ITUB4",
+      "PETR4"
     ],
     "encerradas": [
       {
-        "ativo": "TOTS3",
+        "ativo": "EQTL3",
         "motivo": "Stop",
-        "resultado_pct": -1.14,
-        "resultado_rs": -11.44
+        "resultado_pct": -0.62,
+        "resultado_rs": -6.24
       },
       {
-        "ativo": "CMIG4",
+        "ativo": "ITUB4",
         "motivo": "Stop",
-        "resultado_pct": -1.32,
-        "resultado_rs": -13.17
+        "resultado_pct": -1.91,
+        "resultado_rs": -19.15
       },
       {
-        "ativo": "CURY3",
+        "ativo": "PETR4",
         "motivo": "Stop",
-        "resultado_pct": -1.3,
-        "resultado_rs": -13.05
+        "resultado_pct": -0.36,
+        "resultado_rs": -3.61
       }
     ],
     "novos_sinais": [
       {
-        "ativo": "EQTL3",
+        "ativo": "ALOS3",
         "setups": "Cruzamento MME 9/21 + Testando suporte",
         "bem_avaliado": true
       },
       {
-        "ativo": "ITUB4",
-        "setups": "Cruzamento MACD + Cruzamento MME 9/21",
+        "ativo": "AURE3",
+        "setups": "Cruzamento MME 9/21 + Testando suporte",
         "bem_avaliado": true
       },
       {
-        "ativo": "NATU3",
-        "setups": "Cruzamento MACD + Divergência no MACD",
-        "bem_avaliado": false
+        "ativo": "B3SA3",
+        "setups": "Cruzamento MME 9/21 + Testando suporte",
+        "bem_avaliado": true
       },
       {
-        "ativo": "PETR4",
-        "setups": "Cruzamento MACD + Testando suporte",
+        "ativo": "CURY3",
+        "setups": "Cruzamento MME 9/21 + Testando suporte",
         "bem_avaliado": true
       }
     ]
   },
-  "atualizado_em": "03/12/2026 04:03",
-  "ultimo_dia": "2026-12-01"
+  "atualizado_em": "03/12/2026 06:25",
+  "ultimo_dia": "2026-12-02"
 }
