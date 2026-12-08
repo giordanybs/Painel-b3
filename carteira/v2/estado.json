@@ -1,34 +1,22 @@
 {
   "inicio": "2026-11-05",
-  "ultimo_dia": "2026-12-04",
+  "ultimo_dia": "2026-12-08",
   "eventos": {
-    "compradas": [
-      {
-        "ativo": "ALOS3",
-        "dia": "2026-12-03",
-        "preco": 28.44,
-        "quantidade": 35.0
-      },
-      {
-        "ativo": "AURE3",
-        "dia": "2026-12-03",
-        "preco": 12.23,
-        "quantidade": 81.0
-      },
-      {
-        "ativo": "HYPE3",
-        "dia": "2026-12-03",
-        "preco": 23.76,
-        "quantidade": 42.0
-      }
-    ],
+    "compradas": [],
     "encerradas": [
       {
-        "ativo": "PSSA3",
-        "dia": "2026-12-03",
+        "ativo": "TAEE11",
+        "dia": "2026-12-08",
         "motivo": "Stop",
-        "resultado_pct": -5.5,
-        "resultado_rs": -52.4
+        "resultado_pct": -6.48,
+        "resultado_rs": -61.2
+      },
+      {
+        "ativo": "ENEV3",
+        "dia": "2026-12-08",
+        "motivo": "Stop",
+        "resultado_pct": -5.2,
+        "resultado_rs": -52.86
       }
     ],
     "programadas": [],
@@ -36,47 +24,12 @@
     "fora_do_limite": [],
     "sem_stop_valido": [
       {
-        "ativo": "BRAP4",
-        "setups": "Cruzamento MACD + Divergência no MACD",
-        "motivo": "Nenhum suporte a pelo menos 1,5x o ATR abaixo do preço"
-      },
-      {
-        "ativo": "EQTL3",
-        "setups": "Cruzamento MME 9/21 + Testando suporte",
-        "motivo": "Nenhum suporte a pelo menos 1,5x o ATR abaixo do preço"
-      },
-      {
         "ativo": "PETR3",
         "setups": "Cruzamento MACD + Testando suporte",
-        "motivo": "Stop longe demais (13,2% abaixo; o máximo é 3x o ATR e 8%)"
-      },
-      {
-        "ativo": "PETR4",
-        "setups": "Cruzamento MACD + Testando suporte",
-        "motivo": "Stop longe demais (12,4% abaixo; o máximo é 3x o ATR e 8%)"
-      },
-      {
-        "ativo": "PRIO3",
-        "setups": "Cruzamento MACD + Testando suporte",
-        "motivo": "Stop longe demais (9,7% abaixo; o máximo é 3x o ATR e 8%)"
-      },
-      {
-        "ativo": "VALE3",
-        "setups": "Cruzamento MACD + Divergência no MACD",
-        "motivo": "Nenhum suporte a pelo menos 1,5x o ATR abaixo do preço"
-      },
-      {
-        "ativo": "BPAC11",
-        "setups": "Cruzamento MME 9/21 + Testando suporte",
-        "motivo": "Stop longe demais (12,1% abaixo; o máximo é 3x o ATR e 8%)"
-      },
-      {
-        "ativo": "POMO4",
-        "setups": "Divergência no MACD + Testando suporte",
-        "motivo": "Nenhum suporte a pelo menos 1,5x o ATR abaixo do preço"
+        "motivo": "Stop longe demais (14,0% abaixo; o máximo é 3x o ATR e 8%)"
       }
     ],
     "canceladas": []
   },
-  "atualizado_em": "07/12/2026 08:53"
+  "atualizado_em": "08/12/2026 15:11"
 }

@@ -2,114 +2,60 @@
   "inicio": "2026-10-05",
   "eventos_do_dia": {
     "compradas": [
-      "SMAL11",
-      "ALOS3",
-      "AURE3",
-      "B3SA3",
-      "CMIG4",
-      "EQTL3",
-      "ITUB4",
-      "PETR3",
-      "PETR4",
-      "PRIO3"
+      "BPAC11"
     ],
     "encerradas": [
       {
-        "ativo": "AZZA3",
+        "ativo": "ENEV3",
         "motivo": "Stop",
-        "resultado_pct": -9.63,
-        "resultado_rs": -96.27
+        "resultado_pct": -5.04,
+        "resultado_rs": -50.35
       },
       {
-        "ativo": "PSSA3",
-        "motivo": "Stop",
-        "resultado_pct": -4.79,
-        "resultado_rs": -47.89
+        "ativo": "EQTL3",
+        "motivo": "Stop (abriu abaixo)",
+        "resultado_pct": -1.16,
+        "resultado_rs": -11.57
       },
       {
-        "ativo": "SMAL11",
-        "motivo": "Stop",
-        "resultado_pct": -1.07,
-        "resultado_rs": -10.68
-      },
-      {
-        "ativo": "ALOS3",
-        "motivo": "Stop",
-        "resultado_pct": -2.07,
-        "resultado_rs": -20.69
-      },
-      {
-        "ativo": "AURE3",
+        "ativo": "PETR3",
         "motivo": "Stop",
         "resultado_pct": -0.51,
         "resultado_rs": -5.09
       },
       {
-        "ativo": "B3SA3",
+        "ativo": "PRIO3",
         "motivo": "Stop",
-        "resultado_pct": -1.39,
-        "resultado_rs": -13.95
+        "resultado_pct": -3.08,
+        "resultado_rs": -30.81
       },
       {
-        "ativo": "ITUB4",
+        "ativo": "BPAC11",
         "motivo": "Stop",
-        "resultado_pct": -0.12,
-        "resultado_rs": -1.25
+        "resultado_pct": -0.57,
+        "resultado_rs": -5.74
+      },
+      {
+        "ativo": "CMIG4",
+        "motivo": "Stop",
+        "resultado_pct": -1.17,
+        "resultado_rs": -11.71
+      },
+      {
+        "ativo": "PETR4",
+        "motivo": "Stop",
+        "resultado_pct": -1.36,
+        "resultado_rs": -13.63
       }
     ],
     "novos_sinais": [
       {
-        "ativo": "BRAP4",
-        "setups": "Cruzamento MACD + Divergência no MACD",
-        "bem_avaliado": false
-      },
-      {
-        "ativo": "CMIG4",
-        "setups": "Rompimento de resistência + Testando suporte",
-        "bem_avaliado": false
-      },
-      {
-        "ativo": "EQTL3",
-        "setups": "Cruzamento MME 9/21 + Testando suporte",
-        "bem_avaliado": true
-      },
-      {
-        "ativo": "ITUB4",
-        "setups": "Cruzamento MME 9/21 + Testando suporte",
-        "bem_avaliado": true
-      },
-      {
         "ativo": "PETR3",
         "setups": "Cruzamento MACD + Testando suporte",
         "bem_avaliado": true
-      },
-      {
-        "ativo": "PETR4",
-        "setups": "Cruzamento MACD + Testando suporte",
-        "bem_avaliado": true
-      },
-      {
-        "ativo": "PRIO3",
-        "setups": "Cruzamento MACD + Testando suporte",
-        "bem_avaliado": true
-      },
-      {
-        "ativo": "VALE3",
-        "setups": "Cruzamento MACD + Divergência no MACD",
-        "bem_avaliado": false
-      },
-      {
-        "ativo": "BPAC11",
-        "setups": "Cruzamento MME 9/21 + Testando suporte",
-        "bem_avaliado": true
-      },
-      {
-        "ativo": "POMO4",
-        "setups": "Divergência no MACD + Testando suporte",
-        "bem_avaliado": false
       }
     ]
   },
-  "atualizado_em": "07/12/2026 08:53",
-  "ultimo_dia": "2026-12-04"
+  "atualizado_em": "08/12/2026 15:10",
+  "ultimo_dia": "2026-12-08"
 }
