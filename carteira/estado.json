@@ -2,60 +2,31 @@
   "inicio": "2026-10-05",
   "eventos_do_dia": {
     "compradas": [
-      "BPAC11"
+      "PETR3",
+      "VBBR3"
     ],
     "encerradas": [
       {
-        "ativo": "ENEV3",
+        "ativo": "RAIL3",
         "motivo": "Stop",
-        "resultado_pct": -5.04,
-        "resultado_rs": -50.35
+        "resultado_pct": -5.58,
+        "resultado_rs": -55.77
       },
       {
-        "ativo": "EQTL3",
-        "motivo": "Stop (abriu abaixo)",
-        "resultado_pct": -1.16,
-        "resultado_rs": -11.57
-      },
-      {
-        "ativo": "PETR3",
+        "ativo": "VBBR3",
         "motivo": "Stop",
-        "resultado_pct": -0.51,
-        "resultado_rs": -5.09
-      },
-      {
-        "ativo": "PRIO3",
-        "motivo": "Stop",
-        "resultado_pct": -3.08,
-        "resultado_rs": -30.81
-      },
-      {
-        "ativo": "BPAC11",
-        "motivo": "Stop",
-        "resultado_pct": -0.57,
-        "resultado_rs": -5.74
-      },
-      {
-        "ativo": "CMIG4",
-        "motivo": "Stop",
-        "resultado_pct": -1.17,
-        "resultado_rs": -11.71
-      },
-      {
-        "ativo": "PETR4",
-        "motivo": "Stop",
-        "resultado_pct": -1.36,
-        "resultado_rs": -13.63
+        "resultado_pct": -0.64,
+        "resultado_rs": -6.39
       }
     ],
     "novos_sinais": [
       {
-        "ativo": "PETR3",
-        "setups": "Cruzamento MACD + Testando suporte",
-        "bem_avaliado": true
+        "ativo": "VBBR3",
+        "setups": "Rompimento de resistência + Testando suporte",
+        "bem_avaliado": false
       }
     ]
   },
-  "atualizado_em": "08/12/2026 15:10",
-  "ultimo_dia": "2026-12-08"
+  "atualizado_em": "10/12/2026 19:30",
+  "ultimo_dia": "2026-12-10"
 }
