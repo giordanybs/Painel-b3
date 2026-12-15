@@ -1,29 +1,14 @@
 {
   "inicio": "2026-11-05",
-  "ultimo_dia": "2026-12-10",
+  "ultimo_dia": "2026-12-14",
   "eventos": {
-    "compradas": [
-      {
-        "ativo": "VBBR3",
-        "dia": "2026-12-10",
-        "preco": 33.42,
-        "quantidade": 29.0
-      }
-    ],
-    "encerradas": [
-      {
-        "ativo": "ITUB4",
-        "dia": "2026-12-10",
-        "motivo": "Stop",
-        "resultado_pct": -6.08,
-        "resultado_rs": -59.54
-      }
-    ],
+    "compradas": [],
+    "encerradas": [],
     "programadas": [],
     "novas_ordens": [
       {
-        "ativo": "VBBR3",
-        "setups": "Rompimento de resistência + Testando suporte",
+        "ativo": "GOLD11",
+        "setups": "Cruzamento MME 9/21 + Testando suporte",
         "forca": 2
       }
     ],
@@ -31,5 +16,5 @@
     "sem_stop_valido": [],
     "canceladas": []
   },
-  "atualizado_em": "12/12/2026 01:31"
+  "atualizado_em": "14/12/2026 22:26"
 }
