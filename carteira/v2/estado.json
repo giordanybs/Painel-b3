@@ -1,20 +1,21 @@
 {
   "inicio": "2026-11-05",
-  "ultimo_dia": "2026-12-14",
+  "ultimo_dia": "2026-12-16",
   "eventos": {
-    "compradas": [],
-    "encerradas": [],
-    "programadas": [],
-    "novas_ordens": [
+    "compradas": [
       {
         "ativo": "GOLD11",
-        "setups": "Cruzamento MME 9/21 + Testando suporte",
-        "forca": 2
+        "dia": "2026-12-15",
+        "preco": 22.17,
+        "quantidade": 45.0
       }
     ],
+    "encerradas": [],
+    "programadas": [],
+    "novas_ordens": [],
     "fora_do_limite": [],
     "sem_stop_valido": [],
     "canceladas": []
   },
-  "atualizado_em": "16/12/2026 02:14"
+  "atualizado_em": "16/12/2026 14:06"
 }

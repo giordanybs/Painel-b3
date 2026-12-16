@@ -14,4 +14,4 @@ id,ativo,setups,forca,data_sinal,preco_ref,quantidade,stop_previsto,alvo_previst
 2026-12-02-AURE3,AURE3,Cruzamento MME 9/21 + Testando suporte,2,2026-12-02,12.23,81.0,11.27,14.64,0.5625,Aberta,2026-12-03,12.23,11.27,14.64,Resistência,7.85,,,,,,"[11.27, 11.75, 12.18, 13.0, 14.64]"
 2026-12-02-HYPE3,HYPE3,Cruzamento MME 9/21 + Testando suporte,2,2026-12-02,23.78,42.0,21.99,27.36,0.9557,Aberta,2026-12-03,23.76,21.99,27.3,2x o risco,7.45,,,,,,"[19.59, 20.25, 21.29, 21.99, 23.53, 25.16]"
 2026-12-09-VBBR3,VBBR3,Rompimento de resistência + Testando suporte,2,2026-12-09,33.63,29.0,30.94,40.85,1.3085,Aberta,2026-12-10,33.42,30.94,40.85,Resistência,7.42,,,,,,"[23.32, 25.11, 27.8, 29.54, 30.94, 32.45, 33.24, 36.2, 40.85]"
-2026-12-14-GOLD11,GOLD11,Cruzamento MME 9/21 + Testando suporte,2,2026-12-14,21.87,45,20.94,24.37,0.5026,Pendente,,,,,,,,,,,,"[20.94, 21.66, 22.52, 23.39, 24.37, 25.36]"
+2026-12-14-GOLD11,GOLD11,Cruzamento MME 9/21 + Testando suporte,2,2026-12-14,21.87,45.0,20.94,24.37,0.5026,Aberta,2026-12-15,22.17,20.94,25.36,Resistência,5.55,,,,,,"[20.94, 21.66, 22.52, 23.39, 24.37, 25.36]"
