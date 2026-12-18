@@ -1,21 +1,56 @@
 {
   "inicio": "2026-11-05",
-  "ultimo_dia": "2026-12-16",
+  "ultimo_dia": "2026-12-17",
   "eventos": {
-    "compradas": [
-      {
-        "ativo": "GOLD11",
-        "dia": "2026-12-15",
-        "preco": 22.17,
-        "quantidade": 45.0
-      }
-    ],
+    "compradas": [],
     "encerradas": [],
     "programadas": [],
-    "novas_ordens": [],
+    "novas_ordens": [
+      {
+        "ativo": "MULT3",
+        "setups": "Cruzamento MACD + Testando suporte",
+        "forca": 2
+      },
+      {
+        "ativo": "BBSE3",
+        "setups": "Cruzamento MACD + Testando suporte",
+        "forca": 2
+      },
+      {
+        "ativo": "ISAE4",
+        "setups": "Cruzamento MACD + Testando suporte",
+        "forca": 2
+      }
+    ],
     "fora_do_limite": [],
-    "sem_stop_valido": [],
+    "sem_stop_valido": [
+      {
+        "ativo": "AZZA3",
+        "setups": "Cruzamento MACD + Divergência no MACD",
+        "motivo": "Nenhum suporte a pelo menos 1,5x o ATR abaixo do preço"
+      },
+      {
+        "ativo": "BBDC4",
+        "setups": "Cruzamento MACD + Testando suporte",
+        "motivo": "Nenhum suporte a pelo menos 1,5x o ATR abaixo do preço"
+      },
+      {
+        "ativo": "CURY3",
+        "setups": "Cruzamento MACD + Divergência no MACD",
+        "motivo": "Nenhum suporte a pelo menos 1,5x o ATR abaixo do preço"
+      },
+      {
+        "ativo": "DIRR3",
+        "setups": "Cruzamento MACD + Divergência no MACD",
+        "motivo": "Stop longe demais (11,3% abaixo; o máximo é 3x o ATR e 8%)"
+      },
+      {
+        "ativo": "LREN3",
+        "setups": "Cruzamento MACD + Divergência no MACD",
+        "motivo": "Nenhum suporte a pelo menos 1,5x o ATR abaixo do preço"
+      }
+    ],
     "canceladas": []
   },
-  "atualizado_em": "16/12/2026 14:06"
+  "atualizado_em": "18/12/2026 09:33"
 }

@@ -2,31 +2,64 @@
   "inicio": "2026-10-05",
   "eventos_do_dia": {
     "compradas": [
-      "VBBR3",
       "GOLD11"
     ],
     "encerradas": [
       {
-        "ativo": "WEGE3",
-        "motivo": "Stop",
-        "resultado_pct": -4.85,
-        "resultado_rs": -48.45
-      },
-      {
-        "ativo": "GOLD11",
-        "motivo": "Stop",
-        "resultado_pct": -2.4,
-        "resultado_rs": -24.0
+        "ativo": "VBBR3",
+        "motivo": "Alvo",
+        "resultado_pct": 3.61,
+        "resultado_rs": 36.07
       }
     ],
     "novos_sinais": [
       {
-        "ativo": "GOLD11",
+        "ativo": "AZZA3",
+        "setups": "Cruzamento MACD + Divergência no MACD",
+        "bem_avaliado": false
+      },
+      {
+        "ativo": "BBDC4",
+        "setups": "Cruzamento MACD + Testando suporte",
+        "bem_avaliado": true
+      },
+      {
+        "ativo": "BBSE3",
+        "setups": "Cruzamento MACD + Testando suporte",
+        "bem_avaliado": true
+      },
+      {
+        "ativo": "CURY3",
+        "setups": "Cruzamento MACD + Divergência no MACD",
+        "bem_avaliado": false
+      },
+      {
+        "ativo": "DIRR3",
+        "setups": "Cruzamento MACD + Divergência no MACD",
+        "bem_avaliado": false
+      },
+      {
+        "ativo": "ISAE4",
+        "setups": "Cruzamento MACD + Testando suporte",
+        "bem_avaliado": true
+      },
+      {
+        "ativo": "LREN3",
+        "setups": "Cruzamento MACD + Divergência no MACD",
+        "bem_avaliado": false
+      },
+      {
+        "ativo": "MULT3",
+        "setups": "Cruzamento MACD + Testando suporte",
+        "bem_avaliado": true
+      },
+      {
+        "ativo": "VBBR3",
         "setups": "Cruzamento MME 9/21 + Testando suporte",
         "bem_avaliado": false
       }
     ]
   },
-  "atualizado_em": "16/12/2026 14:06",
-  "ultimo_dia": "2026-12-16"
+  "atualizado_em": "18/12/2026 09:33",
+  "ultimo_dia": "2026-12-17"
 }
