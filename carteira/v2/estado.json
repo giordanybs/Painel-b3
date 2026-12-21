@@ -1,56 +1,44 @@
 {
   "inicio": "2026-11-05",
-  "ultimo_dia": "2026-12-17",
+  "ultimo_dia": "2026-12-21",
   "eventos": {
-    "compradas": [],
-    "encerradas": [],
-    "programadas": [],
-    "novas_ordens": [
+    "compradas": [
       {
         "ativo": "MULT3",
-        "setups": "Cruzamento MACD + Testando suporte",
-        "forca": 2
+        "dia": "2026-12-18",
+        "preco": 27.83,
+        "quantidade": 35.0
       },
       {
         "ativo": "BBSE3",
-        "setups": "Cruzamento MACD + Testando suporte",
-        "forca": 2
+        "dia": "2026-12-18",
+        "preco": 35.6,
+        "quantidade": 28.0
       },
       {
         "ativo": "ISAE4",
-        "setups": "Cruzamento MACD + Testando suporte",
-        "forca": 2
+        "dia": "2026-12-18",
+        "preco": 26.16,
+        "quantidade": 38.0
       }
     ],
+    "encerradas": [],
+    "programadas": [],
+    "novas_ordens": [],
     "fora_do_limite": [],
     "sem_stop_valido": [
       {
-        "ativo": "AZZA3",
-        "setups": "Cruzamento MACD + Divergência no MACD",
-        "motivo": "Nenhum suporte a pelo menos 1,5x o ATR abaixo do preço"
-      },
-      {
-        "ativo": "BBDC4",
+        "ativo": "B3SA3",
         "setups": "Cruzamento MACD + Testando suporte",
-        "motivo": "Nenhum suporte a pelo menos 1,5x o ATR abaixo do preço"
-      },
-      {
-        "ativo": "CURY3",
-        "setups": "Cruzamento MACD + Divergência no MACD",
-        "motivo": "Nenhum suporte a pelo menos 1,5x o ATR abaixo do preço"
-      },
-      {
-        "ativo": "DIRR3",
-        "setups": "Cruzamento MACD + Divergência no MACD",
-        "motivo": "Stop longe demais (11,3% abaixo; o máximo é 3x o ATR e 8%)"
+        "motivo": "Stop longe demais (8,7% abaixo; o máximo é 3x o ATR e 8%)"
       },
       {
         "ativo": "LREN3",
-        "setups": "Cruzamento MACD + Divergência no MACD",
+        "setups": "Cruzamento MACD + Divergência no MACD + Testando suporte",
         "motivo": "Nenhum suporte a pelo menos 1,5x o ATR abaixo do preço"
       }
     ],
     "canceladas": []
   },
-  "atualizado_em": "18/12/2026 09:33"
+  "atualizado_em": "21/12/2026 11:59"
 }
