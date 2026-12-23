@@ -2,54 +2,77 @@
   "inicio": "2026-10-05",
   "eventos_do_dia": {
     "compradas": [
-      "AZZA3",
-      "BBDC4",
-      "BBSE3",
-      "DIRR3",
-      "ISAE4",
-      "MULT3",
-      "VBBR3",
-      "B3SA3"
+      "LREN3",
+      "NASD11",
+      "BBDC3",
+      "CPFE3",
+      "CPLE3",
+      "ITUB4",
+      "RAIL3",
+      "DIVO11"
     ],
     "encerradas": [
       {
-        "ativo": "DIRR3",
+        "ativo": "MULT3",
         "motivo": "Stop",
-        "resultado_pct": -0.72,
-        "resultado_rs": -7.2
+        "resultado_pct": -1.79,
+        "resultado_rs": -17.89
       },
       {
-        "ativo": "ISAE4",
+        "ativo": "LREN3",
         "motivo": "Stop",
-        "resultado_pct": -0.48,
-        "resultado_rs": -4.82
-      },
-      {
-        "ativo": "VBBR3",
-        "motivo": "Stop",
-        "resultado_pct": -1.26,
-        "resultado_rs": -12.57
-      },
-      {
-        "ativo": "GOLD11",
-        "motivo": "Stop (abriu abaixo)",
-        "resultado_pct": -2.25,
-        "resultado_rs": -22.5
+        "resultado_pct": -3.46,
+        "resultado_rs": -34.63
       }
     ],
     "novos_sinais": [
       {
-        "ativo": "B3SA3",
+        "ativo": "BBDC3",
+        "setups": "Cruzamento MACD + Divergência no MACD",
+        "bem_avaliado": false
+      },
+      {
+        "ativo": "BRAV3",
+        "setups": "Cruzamento MACD + Divergência no MACD",
+        "bem_avaliado": false
+      },
+      {
+        "ativo": "CPFE3",
         "setups": "Cruzamento MACD + Testando suporte",
         "bem_avaliado": true
       },
       {
-        "ativo": "NASD11",
-        "setups": "Cruzamento MACD + Cruzamento MME 9/21",
+        "ativo": "CPLE3",
+        "setups": "Cruzamento MACD + Testando suporte",
         "bem_avaliado": true
+      },
+      {
+        "ativo": "ITUB4",
+        "setups": "Cruzamento MACD + Testando suporte",
+        "bem_avaliado": true
+      },
+      {
+        "ativo": "RAIL3",
+        "setups": "Rompimento de resistência + Testando suporte",
+        "bem_avaliado": false
+      },
+      {
+        "ativo": "DIVO11",
+        "setups": "Cruzamento MACD + Testando suporte",
+        "bem_avaliado": true
+      },
+      {
+        "ativo": "CSNA3",
+        "setups": "Cruzamento MACD + Divergência no MACD",
+        "bem_avaliado": false
+      },
+      {
+        "ativo": "ITSA4",
+        "setups": "Cruzamento MACD + Divergência no MACD",
+        "bem_avaliado": false
       }
     ]
   },
-  "atualizado_em": "21/12/2026 11:59",
-  "ultimo_dia": "2026-12-21"
+  "atualizado_em": "23/12/2026 10:38",
+  "ultimo_dia": "2026-12-23"
 }
