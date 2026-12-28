@@ -2,77 +2,29 @@
   "inicio": "2026-10-05",
   "eventos_do_dia": {
     "compradas": [
-      "LREN3",
-      "NASD11",
-      "BBDC3",
-      "CPFE3",
-      "CPLE3",
-      "ITUB4",
-      "RAIL3",
-      "DIVO11"
+      "ITSA4"
     ],
     "encerradas": [
       {
-        "ativo": "MULT3",
+        "ativo": "HYPE3",
         "motivo": "Stop",
-        "resultado_pct": -1.79,
-        "resultado_rs": -17.89
-      },
-      {
-        "ativo": "LREN3",
-        "motivo": "Stop",
-        "resultado_pct": -3.46,
-        "resultado_rs": -34.63
+        "resultado_pct": -5.72,
+        "resultado_rs": -57.22
       }
     ],
     "novos_sinais": [
       {
-        "ativo": "BBDC3",
-        "setups": "Cruzamento MACD + Divergência no MACD",
-        "bem_avaliado": false
-      },
-      {
-        "ativo": "BRAV3",
-        "setups": "Cruzamento MACD + Divergência no MACD",
-        "bem_avaliado": false
-      },
-      {
-        "ativo": "CPFE3",
-        "setups": "Cruzamento MACD + Testando suporte",
+        "ativo": "ALOS3",
+        "setups": "Cruzamento MACD + Cruzamento MME 9/21",
         "bem_avaliado": true
       },
       {
-        "ativo": "CPLE3",
-        "setups": "Cruzamento MACD + Testando suporte",
+        "ativo": "IVVB11",
+        "setups": "Cruzamento MACD + Cruzamento MME 9/21",
         "bem_avaliado": true
-      },
-      {
-        "ativo": "ITUB4",
-        "setups": "Cruzamento MACD + Testando suporte",
-        "bem_avaliado": true
-      },
-      {
-        "ativo": "RAIL3",
-        "setups": "Rompimento de resistência + Testando suporte",
-        "bem_avaliado": false
-      },
-      {
-        "ativo": "DIVO11",
-        "setups": "Cruzamento MACD + Testando suporte",
-        "bem_avaliado": true
-      },
-      {
-        "ativo": "CSNA3",
-        "setups": "Cruzamento MACD + Divergência no MACD",
-        "bem_avaliado": false
-      },
-      {
-        "ativo": "ITSA4",
-        "setups": "Cruzamento MACD + Divergência no MACD",
-        "bem_avaliado": false
       }
     ]
   },
-  "atualizado_em": "25/12/2026 14:56",
-  "ultimo_dia": "2026-12-23"
+  "atualizado_em": "28/12/2026 13:26",
+  "ultimo_dia": "2026-12-28"
 }
