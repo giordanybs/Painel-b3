@@ -2,29 +2,58 @@
   "inicio": "2026-10-05",
   "eventos_do_dia": {
     "compradas": [
-      "ITSA4"
+      "ALOS3",
+      "IVVB11",
+      "GOAU4",
+      "PETR3",
+      "PETR4",
+      "PRIO3",
+      "TOTS3"
     ],
-    "encerradas": [
-      {
-        "ativo": "HYPE3",
-        "motivo": "Stop",
-        "resultado_pct": -5.72,
-        "resultado_rs": -57.22
-      }
-    ],
+    "encerradas": [],
     "novos_sinais": [
       {
-        "ativo": "ALOS3",
+        "ativo": "GOAU4",
         "setups": "Cruzamento MACD + Cruzamento MME 9/21",
         "bem_avaliado": true
       },
       {
-        "ativo": "IVVB11",
+        "ativo": "PETR3",
+        "setups": "Cruzamento MME 9/21 + Divergência no MACD",
+        "bem_avaliado": true
+      },
+      {
+        "ativo": "PETR4",
+        "setups": "Cruzamento MME 9/21 + Divergência no MACD",
+        "bem_avaliado": true
+      },
+      {
+        "ativo": "PRIO3",
+        "setups": "Cruzamento MACD + Rompimento de resistência",
+        "bem_avaliado": true
+      },
+      {
+        "ativo": "TOTS3",
+        "setups": "Cruzamento MACD + Testando suporte",
+        "bem_avaliado": true
+      },
+      {
+        "ativo": "CMIN3",
+        "setups": "Cruzamento MACD + Testando suporte",
+        "bem_avaliado": true
+      },
+      {
+        "ativo": "GGBR4",
         "setups": "Cruzamento MACD + Cruzamento MME 9/21",
+        "bem_avaliado": true
+      },
+      {
+        "ativo": "SANB11",
+        "setups": "Cruzamento MACD + Testando suporte",
         "bem_avaliado": true
       }
     ]
   },
-  "atualizado_em": "28/12/2026 13:26",
-  "ultimo_dia": "2026-12-28"
+  "atualizado_em": "30/12/2026 11:10",
+  "ultimo_dia": "2026-12-30"
 }
